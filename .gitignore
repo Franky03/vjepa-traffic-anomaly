@@ -1,0 +1,24 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model caches & large third-party weights
+.hf_cache/
+yolo11*.pt
+yolov8*.pt
+
+# Raw datasets & local outputs (keep weights/ and assets/)
+data/
+data_clean/
+data_ucf/
+outputs/
+outputs_clean/
+outputs_ucf/
+outputs_system/
+
+# OS files
+.DS_Store
+Thumbs.db
